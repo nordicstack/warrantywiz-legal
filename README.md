@@ -1,0 +1,1 @@
+# warrantywiz-legal
